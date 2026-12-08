@@ -126,21 +126,21 @@ export const siteConfig = {
   testimonials: [
     {
       name: "Rudra",
-      location: "Residential Area, Your City",
+      location: "RTC colony, Hayathnagar",
       project: "6.5\" Home Borewell (650 ft)",
       quote:
         "The drilling truck arrived on schedule, completed the bore cleanly within the day, and guided us clearly on casing depth and pump selection.",
     },
     {
       name: "Shiv",
-      location: "Agricultural Belt, Your District",
+      location: "Vanasthalipuram, Hyderabad",
       project: "Farm Irrigation Borewell (900 ft)",
       quote:
         "Experienced crew and powerful rig. Even in tough hard-rock strata, the work was smooth and pricing matched the initial estimate.",
     },
     {
       name: "Rishabh",
-      location: "Industrial Zone, Your City",
+      location: "ECIL, Hyderabad",
       project: "Commercial Borewell & Flushing",
       quote:
         "Prompt response on WhatsApp and transparent per-foot rates. Our existing borewell water yield improved noticeably after flushing.",
