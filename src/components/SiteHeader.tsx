@@ -4,11 +4,6 @@ import { useState } from "react";
 import {
   Phone,
   Mail,
-  Facebook,
-  Instagram,
-  Youtube,
-  Twitter,
-  Linkedin,
   Menu,
   X,
   MessageCircle,
@@ -61,44 +56,6 @@ export function SiteHeader() {
             ) : null}
           </div>
 
-          {/* Right White Social Media Icons Strip */}
-          <div className="hidden items-center justify-end gap-4 bg-white px-4 py-2 text-[#54a418] md:flex md:w-[30%]">
-            <a
-              href={siteConfig.social.facebook}
-              aria-label="Facebook"
-              className="transition-colors hover:text-[#164e78]"
-            >
-              <Facebook className="h-3.5 w-3.5" />
-            </a>
-            <a
-              href={siteConfig.social.instagram}
-              aria-label="Instagram"
-              className="transition-colors hover:text-[#164e78]"
-            >
-              <Instagram className="h-3.5 w-3.5" />
-            </a>
-            <a
-              href={siteConfig.social.youtube}
-              aria-label="YouTube"
-              className="transition-colors hover:text-[#164e78]"
-            >
-              <Youtube className="h-3.5 w-3.5" />
-            </a>
-            <a
-              href={siteConfig.social.twitter}
-              aria-label="Twitter"
-              className="transition-colors hover:text-[#164e78]"
-            >
-              <Twitter className="h-3.5 w-3.5" />
-            </a>
-            <a
-              href={siteConfig.social.linkedin}
-              aria-label="LinkedIn"
-              className="transition-colors hover:text-[#164e78]"
-            >
-              <Linkedin className="h-3.5 w-3.5" />
-            </a>
-          </div>
         </div>
       </div>
 
