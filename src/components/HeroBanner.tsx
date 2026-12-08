@@ -81,7 +81,7 @@ export function HeroBanner() {
       <div className="w-full bg-[#164e78] text-white">
         <div className="mx-auto grid max-w-7xl grid-cols-2 divide-y divide-white/15 px-4 py-4 sm:grid-cols-4 sm:divide-x sm:divide-y-0 sm:px-6">
           <div className="px-3 py-1.5 text-center">
-            <p className="text-lg font-bold text-[#8ce043] sm:text-xl">15+ Years</p>
+            <p className="text-lg font-bold text-[#8ce043] sm:text-xl">25+ Years</p>
             <p className="text-xs text-slate-200">Drilling Experience</p>
           </div>
           <div className="px-3 py-1.5 text-center">
