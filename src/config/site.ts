@@ -37,8 +37,8 @@ export const siteConfig = {
     "Hello, I would like an enquiry/quote for borewell drilling services.",
   primaryEmail: "gundeboinadheeraj04@gmail.com",
   supportEmail: "",
-  addressLine1: "Plot No. 12, Industrial Area Road",
-  addressLine2: "Your City - 000000, Your State",
+  addressLine1: "Road No. 5, Back side of Sangam Hotel",
+  addressLine2: "Pedda Amberpet, Hayathnagar, Telangana",
   workingHours: "Mon - Sun: 6:00 AM - 9:00 PM (24/7 Emergency Support)",
   social: {
     facebook: "#contact",
@@ -125,21 +125,21 @@ export const siteConfig = {
   ] satisfies ServiceItem[],
   testimonials: [
     {
-      name: "Client Name 1",
+      name: "Rudra",
       location: "Residential Area, Your City",
       project: "6.5\" Home Borewell (650 ft)",
       quote:
         "The drilling truck arrived on schedule, completed the bore cleanly within the day, and guided us clearly on casing depth and pump selection.",
     },
     {
-      name: "Client Name 2",
+      name: "Shiv",
       location: "Agricultural Belt, Your District",
       project: "Farm Irrigation Borewell (900 ft)",
       quote:
         "Experienced crew and powerful rig. Even in tough hard-rock strata, the work was smooth and pricing matched the initial estimate.",
     },
     {
-      name: "Client Name 3",
+      name: "Rishabh",
       location: "Industrial Zone, Your City",
       project: "Commercial Borewell & Flushing",
       quote:
