@@ -127,7 +127,7 @@ export const siteConfig = {
     {
       name: "Rudra",
       location: "RTC colony, Hayathnagar",
-      project: "6.5\" Home Borewell (650 ft)",
+      project: "6.5\" Home Borewell (1100 ft)",
       quote:
         "The drilling truck arrived on schedule, completed the bore cleanly within the day, and guided us clearly on casing depth and pump selection.",
     },
