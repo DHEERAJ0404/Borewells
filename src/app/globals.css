@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+:root {
+  --brand-green: #54a418;
+  --brand-green-dark: #438811;
+  --brand-blue: #164e78;
+  --brand-blue-dark: #0f3858;
+  --brand-sky: #b7e3ff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: "Segoe UI", "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", Arial, sans-serif;
+}
+
+@media (min-width: 768px) {
+  .topbar-green-slash {
+    clip-path: polygon(0 0, 100% 0, calc(100% - 26px) 100%, 0 100%);
+  }
+}
